@@ -49,20 +49,20 @@ git push
 
 ## 📸 Preview
 
+<div align="center">
 | Home |
 |------|
-| ![](assets/home.png) |
+| <img src="assets/home.png" width="800"> |
 
 | EDA | Model |
 |-----|-------|
-| ![](assets/data.png) | ![](assets/model.png) |
+| <img src="assets/data.png" width="400"> | <img src="assets/model.png" width="400"> |
 
 | Prediction History |
 |-------------------|
-| ![](assets/track_record.png) |
-
----
-
+| <img src="assets/track_record.png" width="800"> |
+<div/>
+  
 ## 🏗 Architecture
 
 ```text
